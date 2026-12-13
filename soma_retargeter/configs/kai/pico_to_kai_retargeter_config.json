@@ -1,0 +1,71 @@
+{
+  "initialization_pose": "",
+  "num_initialization_frames": 0,
+  "num_stabilization_frames": 0,
+  "human_robot_scaler_config": "kai/pico_to_kai_scaler_config.json",
+  "feet_stabilizer_config": "kai/kai_feet_stabilizer_config.json",
+  "model_height": 1.0,
+  "ik_iterations": 24,
+  "ik_jacobian_mode": "analytic",
+  "joint_limit_weight": 10.0,
+  "enable_joint_limit_clamp": true,
+  "smooth_joint_filter_weight": 0.0,
+  "collision_weight": 0.0,
+  "enable_post_processing": false,
+  "ik_map": {
+    "pelvis": {
+      "t_body": "pelvis",
+      "r_body": "pelvis",
+      "t_weight": 30.0,
+      "r_weight": 0.0
+    },
+    "spine3": {
+      "t_body": "waist_upper_yaw_link",
+      "r_body": "waist_upper_yaw_link",
+      "t_weight": 0.7,
+      "r_weight": 0.0
+    },
+    "neck": {
+      "t_body": "neck_upper_pitch_link",
+      "r_body": "neck_upper_pitch_link",
+      "t_weight": 0.15,
+      "r_weight": 0.0
+    },
+    "left_shoulder": {
+      "t_body": "left_arm_roll_link",
+      "r_body": "left_arm_roll_link",
+      "t_weight": 1.5,
+      "r_weight": 0.0
+    },
+    "left_elbow": {
+      "t_body": "left_elbow_link",
+      "r_body": "left_elbow_link",
+      "t_weight": 1.0,
+      "r_weight": 0.0
+    },
+    "left_wrist": {
+      "t_body": "left_wrist_pitch_link",
+      "r_body": "left_wrist_pitch_link",
+      "t_weight": 2.0,
+      "r_weight": 0.0
+    },
+    "right_shoulder": {
+      "t_body": "right_arm_roll_link",
+      "r_body": "right_arm_roll_link",
+      "t_weight": 1.5,
+      "r_weight": 0.0
+    },
+    "right_elbow": {
+      "t_body": "right_elbow_link",
+      "r_body": "right_elbow_link",
+      "t_weight": 1.0,
+      "r_weight": 0.0
+    },
+    "right_wrist": {
+      "t_body": "right_wrist_pitch_link",
+      "r_body": "right_wrist_pitch_link",
+      "t_weight": 2.0,
+      "r_weight": 0.0
+    }
+  }
+}

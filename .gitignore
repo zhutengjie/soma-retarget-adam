@@ -1,0 +1,76 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+assets/motions/
+
+# Virtual Environments
+.venv
+
+# IDE
+.vscode/
+.idea/
+.cache/
+.ruff_cache/
+.pytest_cache/
+.codex/
+.agents/
+
+# Log files, settings
+imgui.ini
+
+# Local datasets, motion captures, and generated outputs
+*.bvh
+*.csv
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.parquet
+*.feather
+*.json
+*.mp4
+*.mov
+*.avi
+
+# Local and generated configuration files
+*_config.json
+*_config_*.json
+*.yaml
+*.yml
+*.toml
+*.local.json
+*.local.yaml
+*.local.yml
+*.local.toml
+# Project configuration and fixed reference skeletons
+!/pyproject.toml
+!/assets/*_config.json
+!/soma_retargeter/configs/*/*_config.json
+!/soma_retargeter/configs/ours/adam_zero.bvh
+!/soma_retargeter/configs/ours/g1_set_zero.bvh
+!/soma_retargeter/configs/soma/adam_set_zero.bvh
+!/soma_retargeter/configs/soma/soma_zero_frame0.bvh
+!/ros2-mocap_optitrack_motion_tracking/mocap_optitrack_*/config/*.yaml
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Capture sessions, reports, and render output
+/assets/video/
+/outputs/
+/walk/
+/20[0-9][0-9][0-9][0-9][0-9][0-9]*/
+/*_missing_*.txt
+*.log
+*.bag
+*.mcap
+*.db3

@@ -1,0 +1,32 @@
+{
+  "import_folder": "walk",
+  "export_folder": "assets/motions/g1_stair_csv",
+  "pkl_export_folder": "assets/motions/g1_stair_pkl",
+  "batch_size": 256,
+  "runtime_device": "cuda",
+  "execution_mode": "gpu_parallel",
+  "viewer_fps": 120,
+  "viewer_vsync": false,
+  "viewer_robot_offset": [1.0, 0.0, 0.0],
+  "viewer_robot_spacing": 1.0,
+  "retargeter": "Newton",
+  "retarget_source": "soma",
+  "retarget_target": "unitree_g1",
+  "retarget_source_facing_direction": "Mujoco",
+  "terrain": {
+    "enabled": true,
+    "type": "stairs",
+    "origin": [0.0, -0.6, 0.0],
+    "direction": [0.0, -1.0],
+    "step_count": 10,
+    "step_width": 1.4,
+    "step_depth": 0.35,
+    "step_height": 0.12,
+    "top_platform_depth": 4.0,
+    "body_transition_width": 0.12,
+    "body_height_scale": 1.0,
+    "foot_height_scale": 1.0,
+    "foot_clearance": 0.0,
+    "friction": 1.0
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "import_folder": "simplified",
+  "export_folder": "kai_pkl",
+  "sample_rate": 30,
+  "batch_size": 1,
+  "runtime_device": "cpu",
+  "execution_mode": "cpu_serial",
+  "retargeter": "Newton",
+  "retarget_source": "pico",
+  "pipeline_source_type": "soma",
+  "retarget_target": "kai",
+  "enable_post_processing": false,
+  "retargeter_config": "kai/pico_to_kai_retargeter_config.json"
+}

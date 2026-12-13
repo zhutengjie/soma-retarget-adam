@@ -1,0 +1,15 @@
+{
+	"import_folder": "walk",
+	"export_folder": "assets/motions/g1_pkl/g1_pkl",
+	"batch_size": 256,
+	"runtime_device": "cuda",
+	"execution_mode": "gpu_parallel",
+	"viewer_fps": 120,
+	"viewer_vsync": false,
+	"viewer_robot_offset": [1.0, 0.0, 0.0],
+	"viewer_robot_spacing": 1.0,
+	"retargeter": "Newton",
+	"retarget_source": "soma",
+	"retarget_target": "unitree_g1" ,
+	"retarget_source_facing_direction": "Mujoco"
+}

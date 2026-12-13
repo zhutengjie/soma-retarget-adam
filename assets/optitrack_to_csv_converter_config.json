@@ -1,0 +1,54 @@
+{
+	"import_folder": "assets/motions/converted_bvh_data",
+	"export_folder": "assets/motions/g1_pkl",
+	"batch_size": 1,
+	"runtime_device": "cuda",
+	"execution_mode": "gpu_parallel",
+	"viewer_fps": 50,
+	"viewer_vsync": false,
+	"threaded_retargeting": true,
+	"loop_overrun_warning_seconds": 0.02,
+	"loop_overrun_warning_interval_seconds": 1.0,
+	"world_axis_scale": 0.2,
+	"viewer_robot_offset": [1.0, 0.0, 0.0],
+	"retargeter": "Newton",
+	"retarget_source": "optitrack",
+	"retarget_target": "unitree_g1",
+	"retarget_source_facing_direction": "ours",
+	"realtime_enable_post_processing": false,
+	"realtime_stream_reset_gap": 1.0,
+	"robot_terrain": {
+		"enabled": true,
+		"socket": "/tmp/soma_terrain.sock",
+		"show": true,
+		"adaptation": {
+			"lock_feet": false,
+			"map_max_age": 0.3,
+			"heading_max_age": 0.5,
+			"max_foot_offset": 0.35,
+			"max_body_offset": 0.12
+		}
+	},
+	"realtime_motion": {
+		"yaw_degrees": 0.0,
+		"origin": [0.0, 0.0, 0.0],
+		"recenter_xy": true
+	},
+	"realtime_terrain_adaptation": {
+		"enabled": true,
+		"body_smooth_time": 0.12,
+		"foot_smooth_time": 0.07,
+		"normal_smooth_time": 0.10,
+		"foot_probe_radius": 0.06,
+		"swing_probe_margin": 0.25,
+		"max_foot_tilt_degrees": 30.0
+	},
+	"optitrack_socket": "/tmp/mocap_skeletons.sock",
+	"retarget_udp_enabled": true,
+	"retarget_udp_host": "127.0.0.1",
+	"retarget_udp_port": 5005,
+	"retarget_udp_queue_size": 10,
+	"source_skeleton": "soma_retargeter/configs/ours/g1_set_zero.bvh",
+	"show_source": true,
+	"show_robot": true
+}
